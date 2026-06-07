@@ -47,7 +47,7 @@ npm run dev
 
 ## Live Demo
 
-Add your Vercel deployment URL here after deployment.
+https://popx-react-assignments.netlify.app/
 
 ## GitHub Repository
 
